@@ -306,14 +306,6 @@
     "image": "https://pbs.twimg.com/media/HMCzIoyWAAASWge?format=jpg&name=large",
     "url": "https://x.com/gree_ent_music/status/2063593543189582136"
   },
-  {
-    "title": "ANIMAX MUSIX 2026 ",
-    "start": "2026-11-12",
-    "description": "ANIMAX MUSIX 2026 ",
-    "allDay": true,
-    "image": "https://pbs.twimg.com/media/HOWxthIawAA1gW-?format=jpg&name=large",
-    "url": "https://www.animax.co.jp/events/animaxmusix/?utm_source=animax&utm_medium=tw&utm_campaign=animaxmusix2607_lp"
-  },
     {
     "title": "HoneyWorks feat.ハコニワリリィ、2nd EVENT「Wonder Greeting」",
     "start": "2026-11-15",
@@ -322,5 +314,21 @@
     "end": "2026-11-15",
     "image": "https://hakoniwalily.jp/cms/wp-content/uploads/2026/09/5123dbcfcf2417faa962573986ec3e00-1085x1536.jpg",
     "url": "https://hakoniwalily.jp/news/20260815-1615/"
-    }
+    },
+    {
+    "title": "ANIMAX MUSIX 2026 ",
+    "start": "2026-11-21",
+    "description": "ANIMAX MUSIX 2026 ",
+    "allDay": true,
+    "image": "https://pbs.twimg.com/media/HOWxthIawAA1gW-?format=jpg&name=large",
+    "url": "https://www.animax.co.jp/events/animaxmusix/?utm_source=animax&utm_medium=tw&utm_campaign=animaxmusix2607_lp"
+  },
+    {
+    "title": "HoneyWorks feat.ハコニワリリィ2nd LIVE「Blooming Lily」",
+    "start": "2027-02-20",
+    "description": "HoneyWorks feat.ハコニワリリィ2nd LIVE「Blooming Lily」",
+    "allDay": true,
+    "image": "https://hakoniwalily.jp/cms/wp-content/uploads/2026/11/25eeb2f9b78b8e9f84326a8fe5f21f1b-3-1085x1536.jpg",
+    "url": "https://hakoniwalily.jp/news/20261115-1800/"
+  }
 ]
